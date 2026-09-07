@@ -1,0 +1,15 @@
+# Multi-task emotion recognition on EmoArt-5k (SigLIP2 + DINOv3 tracks)
+# Tested with: torch 2.10.0+cu128, torchvision 0.25.0, transformers 5.16.1 (Python 3.12)
+torch>=2.4
+torchvision
+numpy
+pillow
+transformers>=4.56    # >=4.49 for SigLIP2, >=4.56 for DINOv3
+accelerate>=1.0
+scikit-learn
+matplotlib
+tqdm
+pyyaml
+# Optional - only needed to full-fine-tune siglip2-giant-opt on 24 GB GPUs
+# (paged 8-bit AdamW); not used by the DINOv3 track:
+# bitsandbytes>=0.45
